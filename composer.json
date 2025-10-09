@@ -1,0 +1,14 @@
+{
+  "name": "codex/wp-webpush",
+  "description": "Web Push notifications for WordPress (VAPID)",
+  "type": "wordpress-plugin",
+  "require": {
+    "minishlink/web-push": "^7.0 || ^8.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "WPWP\\": "includes/"
+    }
+  }
+}
+
